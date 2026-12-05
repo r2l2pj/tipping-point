@@ -1,0 +1,328 @@
+{
+  "layers": [
+    {
+      "id": "nisar_water",
+      "date": "2026-12-05",
+      "kind": "nisar_extra",
+      "png": "png/nisar_water.png",
+      "cog": null,
+      "bounds": [
+        -58.0,
+        -33.999842,
+        -48.001818,
+        -22.5
+      ],
+      "legend": [
+        {
+          "label": "NISAR-observed water (candidate)",
+          "color": "#08519c"
+        }
+      ],
+      "label": "NISAR-observed water (candidate)",
+      "sensor": "NISAR",
+      "pass_date": "2026-12-03",
+      "pass_track": "060A",
+      "age_days": 2,
+      "note": "HH < −18 dB on the latest NISAR pass ≤ 12 d old, outside permanent water; candidate (also lights flooded rice / irrigation)."
+    },
+    {
+      "id": "tpi_flood_nisar_d0",
+      "date": "2026-12-05",
+      "png": "png/tpi_flood_nisar_d0.png",
+      "cog": "cog/tpi_flood_nisar_today.tif",
+      "bounds": [
+        -58.0,
+        -33.999842,
+        -48.001818,
+        -22.5
+      ],
+      "legend": [
+        "Baixo",
+        "Moderado",
+        "Alto",
+        "Crítico"
+      ],
+      "forecast": false,
+      "label": "Flood risk with NISAR-observed water (candidate)",
+      "note": "Flood index (TPI) raised to Critical only where the latest NISAR radar pass up to 12 days before the map day saw open water (HH < −18 dB, outside permanent water) ON THE RIVER FLOODPLAIN (HAND ≤ 5 m): max(TPI, 0.8 × water on floodplain). NISAR water off the floodplain (mostly flooded rice paddies / reservoirs) is shown in the NISAR-water overlay but does not raise risk. Candidate water — never confirmed; no pass ≠ no risk.",
+      "nisar_passes": [
+        {
+          "date": "2026-11-24",
+          "track": "103A",
+          "id": "nisar_hh_20261124_103A"
+        },
+        {
+          "date": "2026-11-24",
+          "track": "111D",
+          "id": "nisar_hh_20261124_111D"
+        },
+        {
+          "date": "2026-11-25",
+          "track": "125D",
+          "id": "nisar_hh_20261125_125D"
+        },
+        {
+          "date": "2026-11-26",
+          "track": "132A",
+          "id": "nisar_hh_20261126_132A"
+        },
+        {
+          "date": "2026-11-27",
+          "track": "154D",
+          "id": "nisar_hh_20261127_154D"
+        },
+        {
+          "date": "2026-11-28",
+          "track": "161A",
+          "id": "nisar_hh_20261128_161A"
+        },
+        {
+          "date": "2026-11-29",
+          "track": "002A",
+          "id": "nisar_hh_20261129_002A"
+        },
+        {
+          "date": "2026-11-29",
+          "track": "010D",
+          "id": "nisar_hh_20261129_010D"
+        },
+        {
+          "date": "2026-11-30",
+          "track": "024D",
+          "id": "nisar_hh_20261130_024D"
+        },
+        {
+          "date": "2026-12-01",
+          "track": "031A",
+          "id": "nisar_hh_20261201_031A"
+        },
+        {
+          "date": "2026-12-03",
+          "track": "060A",
+          "id": "nisar_hh_20261203_060A"
+        }
+      ],
+      "nisar_water_km2": 5164.039,
+      "nisar_outside_floodplain_pct": 80.5,
+      "nisar_raised_km2": 1008.358
+    },
+    {
+      "id": "tpi_flood_nisar_d1",
+      "date": "2026-12-06",
+      "png": "png/tpi_flood_nisar_d1.png",
+      "cog": null,
+      "bounds": [
+        -58.0,
+        -33.999842,
+        -48.001818,
+        -22.5
+      ],
+      "legend": [
+        "Baixo",
+        "Moderado",
+        "Alto",
+        "Crítico"
+      ],
+      "forecast": true,
+      "label": "Flood risk with NISAR-observed water (candidate)",
+      "note": "Flood index (TPI) raised to Critical only where the latest NISAR radar pass up to 12 days before the map day saw open water (HH < −18 dB, outside permanent water) ON THE RIVER FLOODPLAIN (HAND ≤ 5 m): max(TPI, 0.8 × water on floodplain). NISAR water off the floodplain (mostly flooded rice paddies / reservoirs) is shown in the NISAR-water overlay but does not raise risk. Candidate water — never confirmed; no pass ≠ no risk.",
+      "nisar_passes": [
+        {
+          "date": "2026-11-24",
+          "track": "103A",
+          "id": "nisar_hh_20261124_103A"
+        },
+        {
+          "date": "2026-11-24",
+          "track": "111D",
+          "id": "nisar_hh_20261124_111D"
+        },
+        {
+          "date": "2026-11-25",
+          "track": "125D",
+          "id": "nisar_hh_20261125_125D"
+        },
+        {
+          "date": "2026-11-26",
+          "track": "132A",
+          "id": "nisar_hh_20261126_132A"
+        },
+        {
+          "date": "2026-11-27",
+          "track": "154D",
+          "id": "nisar_hh_20261127_154D"
+        },
+        {
+          "date": "2026-11-28",
+          "track": "161A",
+          "id": "nisar_hh_20261128_161A"
+        },
+        {
+          "date": "2026-11-29",
+          "track": "002A",
+          "id": "nisar_hh_20261129_002A"
+        },
+        {
+          "date": "2026-11-29",
+          "track": "010D",
+          "id": "nisar_hh_20261129_010D"
+        },
+        {
+          "date": "2026-11-30",
+          "track": "024D",
+          "id": "nisar_hh_20261130_024D"
+        },
+        {
+          "date": "2026-12-01",
+          "track": "031A",
+          "id": "nisar_hh_20261201_031A"
+        },
+        {
+          "date": "2026-12-03",
+          "track": "060A",
+          "id": "nisar_hh_20261203_060A"
+        }
+      ],
+      "nisar_water_km2": 5164.039,
+      "nisar_outside_floodplain_pct": 80.5,
+      "nisar_raised_km2": 1008.358
+    },
+    {
+      "id": "tpi_flood_nisar_d2",
+      "date": "2026-12-07",
+      "png": "png/tpi_flood_nisar_d2.png",
+      "cog": null,
+      "bounds": [
+        -58.0,
+        -33.999842,
+        -48.001818,
+        -22.5
+      ],
+      "legend": [
+        "Baixo",
+        "Moderado",
+        "Alto",
+        "Crítico"
+      ],
+      "forecast": true,
+      "label": "Flood risk with NISAR-observed water (candidate)",
+      "note": "Flood index (TPI) raised to Critical only where the latest NISAR radar pass up to 12 days before the map day saw open water (HH < −18 dB, outside permanent water) ON THE RIVER FLOODPLAIN (HAND ≤ 5 m): max(TPI, 0.8 × water on floodplain). NISAR water off the floodplain (mostly flooded rice paddies / reservoirs) is shown in the NISAR-water overlay but does not raise risk. Candidate water — never confirmed; no pass ≠ no risk.",
+      "nisar_passes": [
+        {
+          "date": "2026-11-25",
+          "track": "125D",
+          "id": "nisar_hh_20261125_125D"
+        },
+        {
+          "date": "2026-11-26",
+          "track": "132A",
+          "id": "nisar_hh_20261126_132A"
+        },
+        {
+          "date": "2026-11-27",
+          "track": "154D",
+          "id": "nisar_hh_20261127_154D"
+        },
+        {
+          "date": "2026-11-28",
+          "track": "161A",
+          "id": "nisar_hh_20261128_161A"
+        },
+        {
+          "date": "2026-11-29",
+          "track": "002A",
+          "id": "nisar_hh_20261129_002A"
+        },
+        {
+          "date": "2026-11-29",
+          "track": "010D",
+          "id": "nisar_hh_20261129_010D"
+        },
+        {
+          "date": "2026-11-30",
+          "track": "024D",
+          "id": "nisar_hh_20261130_024D"
+        },
+        {
+          "date": "2026-12-01",
+          "track": "031A",
+          "id": "nisar_hh_20261201_031A"
+        },
+        {
+          "date": "2026-12-03",
+          "track": "060A",
+          "id": "nisar_hh_20261203_060A"
+        }
+      ],
+      "nisar_water_km2": 4444.049,
+      "nisar_outside_floodplain_pct": 79.1,
+      "nisar_raised_km2": 927.379
+    },
+    {
+      "id": "tpi_flood_nisar_d3",
+      "date": "2026-12-08",
+      "png": "png/tpi_flood_nisar_d3.png",
+      "cog": null,
+      "bounds": [
+        -58.0,
+        -33.999842,
+        -48.001818,
+        -22.5
+      ],
+      "legend": [
+        "Baixo",
+        "Moderado",
+        "Alto",
+        "Crítico"
+      ],
+      "forecast": true,
+      "label": "Flood risk with NISAR-observed water (candidate)",
+      "note": "Flood index (TPI) raised to Critical only where the latest NISAR radar pass up to 12 days before the map day saw open water (HH < −18 dB, outside permanent water) ON THE RIVER FLOODPLAIN (HAND ≤ 5 m): max(TPI, 0.8 × water on floodplain). NISAR water off the floodplain (mostly flooded rice paddies / reservoirs) is shown in the NISAR-water overlay but does not raise risk. Candidate water — never confirmed; no pass ≠ no risk.",
+      "nisar_passes": [
+        {
+          "date": "2026-11-26",
+          "track": "132A",
+          "id": "nisar_hh_20261126_132A"
+        },
+        {
+          "date": "2026-11-27",
+          "track": "154D",
+          "id": "nisar_hh_20261127_154D"
+        },
+        {
+          "date": "2026-11-28",
+          "track": "161A",
+          "id": "nisar_hh_20261128_161A"
+        },
+        {
+          "date": "2026-11-29",
+          "track": "002A",
+          "id": "nisar_hh_20261129_002A"
+        },
+        {
+          "date": "2026-11-29",
+          "track": "010D",
+          "id": "nisar_hh_20261129_010D"
+        },
+        {
+          "date": "2026-11-30",
+          "track": "024D",
+          "id": "nisar_hh_20261130_024D"
+        },
+        {
+          "date": "2026-12-01",
+          "track": "031A",
+          "id": "nisar_hh_20261201_031A"
+        },
+        {
+          "date": "2026-12-03",
+          "track": "060A",
+          "id": "nisar_hh_20261203_060A"
+        }
+      ],
+      "nisar_water_km2": 3191.42,
+      "nisar_outside_floodplain_pct": 79.0,
+      "nisar_raised_km2": 670.28
+    }
+  ]
+}
