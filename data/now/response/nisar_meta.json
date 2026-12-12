@@ -1,0 +1,66 @@
+{
+  "source": "nisar-gcov",
+  "collection": "NISAR_L2_GCOV_V1",
+  "generated_at": "2026-12-12T11:37:01Z",
+  "bbox": [
+    -58.0,
+    -34.0,
+    -48.0,
+    -22.5
+  ],
+  "latest_acquired": null,
+  "latency_h": null,
+  "n_granules": 366,
+  "pairs": [],
+  "rejected_pairs": [
+    {
+      "pre": "NISAR_L2_PR_GCOV_036_161_A_160_4005_DHDH_A_20261128T095402_20261128T095437_P05036_N_F_J_001",
+      "post": "NISAR_L2_PR_GCOV_037_161_A_160_4005_DHDH_A_20261210T095403_20261210T095437_P05036_F_F_J_001",
+      "reason": "water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used"
+    },
+    {
+      "pre": "NISAR_L2_PR_GCOV_036_161_A_161_2005_DHDH_M_20261128T095436_20261128T095510_P05036_N_F_J_001",
+      "post": "NISAR_L2_PR_GCOV_037_161_A_161_2005_DHDH_M_20261210T095436_20261210T095511_P05036_F_F_J_001",
+      "reason": "water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used"
+    },
+    {
+      "pre": "NISAR_L2_PR_GCOV_036_161_A_162_2005_DHDH_A_20261128T095509_20261128T095544_P05036_N_F_J_001",
+      "post": "NISAR_L2_PR_GCOV_037_161_A_162_2005_DHDH_A_20261210T095510_20261210T095545_P05036_F_F_J_001",
+      "reason": "water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used"
+    }
+  ],
+  "flooded_km2": null,
+  "open_water_km2": null,
+  "bright_km2": null,
+  "new_km2": null,
+  "receded_km2": null,
+  "people_flooded": null,
+  "method": {
+    "algorithm": "tp.flood_mask.flood_mask (wa_2025): pre->post dB drop < -3.0 dB into water (Otsu, clamp -15.0 dB), pre-water excluded, HAND gate, bright-flood layer, MMU 3.0 ha",
+    "res_m": 100.0,
+    "multilook": "mean linear power per block",
+    "hand": "HAND (m), data/static/south_brazil/terrain/hand_90m.tif",
+    "people": "GPW v4.11 2020 count, pixel-centre sampled, area-weighted"
+  },
+  "_null_reasons": {
+    "pair 161A_160": "water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used",
+    "pair 161A_161": "water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used",
+    "pair 161A_162": "water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used",
+    "pairs": "no comparable NISAR pair this pass (water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used)",
+    "flooded_km2": "no comparable NISAR pair this pass (water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used)",
+    "new_km2": "no comparable NISAR pair this pass (water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used)",
+    "receded_km2": "no comparable NISAR pair this pass (water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used)",
+    "people_flooded": "no comparable NISAR pair this pass (water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used)",
+    "open_water_km2": "no comparable NISAR pair this pass (water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used)",
+    "bright_km2": "no comparable NISAR pair this pass (water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used)"
+  },
+  "search_window": [
+    "2026-10-13T11:37:01Z",
+    "2026-12-12T11:37:01Z"
+  ],
+  "newest_available_acquired": "2026-12-10T09:55:10Z",
+  "newer_unpaired": [],
+  "status": "no_usable_pair",
+  "status_label": "No usable NISAR pair this pass \u2014 flood candidates not computed (water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used)",
+  "geojson": null
+}
