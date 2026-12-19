@@ -1,0 +1,246 @@
+{
+ "generated_at": "2026-12-19T19:19:35.567615+00:00",
+ "layers": [
+  {
+   "id": "p_trigger_24h",
+   "date": "2026-12-19",
+   "horizon_days": 1,
+   "png": "png/p_trigger_24h.png",
+   "cog": "cog/p_trigger_24h.tif",
+   "legend": {
+    "type": "relative_index",
+    "stops": [
+     0,
+     0.1,
+     0.25,
+     0.5,
+     0.75,
+     1
+    ]
+   },
+   "title": "P(landslide trigger within 24h)",
+   "serve_note": null,
+   "bounds": [
+    -58.0,
+    -33.999842,
+    -48.001818,
+    -22.5
+   ],
+   "forecast": true,
+   "partly_forecast": true,
+   "basis": "observed+forecast",
+   "obs_days": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "forecast_days": [
+    "2026-12-19"
+   ],
+   "obs_through": "2026-12-18",
+   "gfs_issued": "2026-12-19T00:00:00Z",
+   "basis_label": "P(landslide trigger within 24h) \u2014 observed IMERG to Dec 18 + NOAA GFS forecast to Dec 19 (issued 2026-12-19 00:00 UTC)",
+   "low_skill": false,
+   "domain": "Brazilian land only \u2014 product scope: no landslide labels and no Brazilian civil-defence audience outside Brazil",
+   "model": {
+    "name": "xgb_rain_soil",
+    "combine": "P_live_H = p_trigger_H x t_ml (band 't_ml' of ml_static_now_v2.tif = data/cog/t_ml_v2.tif)",
+    "version": null,
+    "test_metrics": "data/ml/ml_card_v2.json"
+   },
+   "stats": {
+    "p50": 0.0106,
+    "p99": 0.0617,
+    "max": 0.2554,
+    "n_cells": 580968
+   }
+  },
+  {
+   "id": "p_trigger_48h",
+   "date": "2026-12-19",
+   "horizon_days": 2,
+   "png": "png/p_trigger_48h.png",
+   "cog": "cog/p_trigger_48h.tif",
+   "legend": {
+    "type": "relative_index",
+    "stops": [
+     0,
+     0.1,
+     0.25,
+     0.5,
+     0.75,
+     1
+    ]
+   },
+   "title": "P(landslide trigger within 48h)",
+   "serve_note": null,
+   "bounds": [
+    -58.0,
+    -33.999842,
+    -48.001818,
+    -22.5
+   ],
+   "forecast": true,
+   "partly_forecast": true,
+   "basis": "observed+forecast",
+   "obs_days": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "forecast_days": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "obs_through": "2026-12-18",
+   "gfs_issued": "2026-12-19T00:00:00Z",
+   "basis_label": "P(landslide trigger within 48h) \u2014 observed IMERG to Dec 18 + NOAA GFS forecast to Dec 20 (issued 2026-12-19 00:00 UTC)",
+   "low_skill": false,
+   "domain": "Brazilian land only \u2014 product scope: no landslide labels and no Brazilian civil-defence audience outside Brazil",
+   "model": {
+    "name": "xgb_rain_soil",
+    "combine": "P_live_H = p_trigger_H x t_ml (band 't_ml' of ml_static_now_v2.tif = data/cog/t_ml_v2.tif)",
+    "version": null,
+    "test_metrics": "data/ml/ml_card_v2.json"
+   },
+   "stats": {
+    "p50": 0.0231,
+    "p99": 0.1181,
+    "max": 0.4045,
+    "n_cells": 580968
+   }
+  },
+  {
+   "id": "p_trigger_72h",
+   "date": "2026-12-19",
+   "horizon_days": 3,
+   "png": "png/p_trigger_72h.png",
+   "cog": "cog/p_trigger_72h.tif",
+   "legend": {
+    "type": "relative_index",
+    "stops": [
+     0,
+     0.1,
+     0.25,
+     0.5,
+     0.75,
+     1
+    ]
+   },
+   "title": "P(landslide trigger within 72h)",
+   "serve_note": null,
+   "bounds": [
+    -58.0,
+    -33.999842,
+    -48.001818,
+    -22.5
+   ],
+   "forecast": true,
+   "partly_forecast": true,
+   "basis": "observed+forecast",
+   "obs_days": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "forecast_days": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "obs_through": "2026-12-18",
+   "gfs_issued": "2026-12-19T00:00:00Z",
+   "basis_label": "P(landslide trigger within 72h) \u2014 observed IMERG to Dec 18 + NOAA GFS forecast to Dec 21 (issued 2026-12-19 00:00 UTC)",
+   "low_skill": false,
+   "domain": "Brazilian land only \u2014 product scope: no landslide labels and no Brazilian civil-defence audience outside Brazil",
+   "model": {
+    "name": "xgb_rain_soil",
+    "combine": "P_live_H = p_trigger_H x t_ml (band 't_ml' of ml_static_now_v2.tif = data/cog/t_ml_v2.tif)",
+    "version": null,
+    "test_metrics": "data/ml/ml_card_v2.json"
+   },
+   "stats": {
+    "p50": 0.0309,
+    "p99": 0.1436,
+    "max": 0.4417,
+    "n_cells": 580968
+   }
+  },
+  {
+   "id": "p_trigger_7d",
+   "date": "2026-12-19",
+   "horizon_days": 7,
+   "png": "png/p_trigger_7d.png",
+   "cog": "cog/p_trigger_7d.tif",
+   "legend": {
+    "type": "relative_index",
+    "stops": [
+     0,
+     0.1,
+     0.25,
+     0.5,
+     0.75,
+     1
+    ]
+   },
+   "title": "P(landslide trigger within 7d)",
+   "serve_note": null,
+   "bounds": [
+    -58.0,
+    -33.999842,
+    -48.001818,
+    -22.5
+   ],
+   "forecast": true,
+   "partly_forecast": true,
+   "basis": "observed+forecast",
+   "obs_days": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "forecast_days": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25"
+   ],
+   "obs_through": "2026-12-18",
+   "gfs_issued": "2026-12-19T00:00:00Z",
+   "basis_label": "P(landslide trigger within 7d) \u2014 observed IMERG to Dec 18 + NOAA GFS forecast to Dec 25 (issued 2026-12-19 00:00 UTC)",
+   "low_skill": true,
+   "domain": "Brazilian land only \u2014 product scope: no landslide labels and no Brazilian civil-defence audience outside Brazil",
+   "model": {
+    "name": "xgb_rain_soil",
+    "combine": "P_live_H = p_trigger_H x t_ml (band 't_ml' of ml_static_now_v2.tif = data/cog/t_ml_v2.tif)",
+    "version": null,
+    "test_metrics": "data/ml/ml_card_v2.json"
+   },
+   "stats": {
+    "p50": 0.0626,
+    "p99": 0.2227,
+    "max": 0.5304,
+    "n_cells": 580968
+   }
+  }
+ ]
+}

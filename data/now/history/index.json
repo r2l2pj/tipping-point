@@ -1,0 +1,373 @@
+{
+  "schema": "tipping-point/now-history@1",
+  "keep": 8,
+  "cadence_h": 3,
+  "updated_at": "2026-12-19T19:20:01Z",
+  "note": "Past Now runs (every 3 h), newest first, rolling: the last 8 runs (~24 h). Map frames (PNG) + summary + TPI_flood d0..d3 COGs (for NISAR agreement leads); other COGs, GeoJSON and the response layers are not kept. Each run's layer dates are as issued then.",
+  "paths_relative_to": "data/ (same as the root manifest); a run's own manifest paths resolve under its run directory",
+  "runs": [
+    {
+      "run": "2026-12-19T19:12:25Z",
+      "id": "20261219T191225Z",
+      "manifest": "now/history/20261219T191225Z/manifest.json",
+      "imerg": "2026-12-19T00Z",
+      "gfs_issued": "2026-12-19T00:00:00Z",
+      "smap": "2026-12-17T22:30:00Z",
+      "mode": "live",
+      "layers": 105,
+      "critical_km2_any": 278.8942720967201,
+      "alert_km2_any": 1435.6255875834809
+    },
+    {
+      "run": "2026-12-19T17:59:13Z",
+      "id": "20261219T175913Z",
+      "manifest": "now/history/20261219T175913Z/manifest.json",
+      "imerg": "2026-12-19T00Z",
+      "gfs_issued": "2026-12-19T00:00:00Z",
+      "smap": "2026-12-17T22:30:00Z",
+      "mode": "live",
+      "layers": 105,
+      "critical_km2_any": 278.8942720967201,
+      "alert_km2_any": 1435.6255875834809
+    },
+    {
+      "run": "2026-12-19T13:42:40Z",
+      "id": "20261219T134240Z",
+      "manifest": "now/history/20261219T134240Z/manifest.json",
+      "imerg": "2026-12-19T00Z",
+      "gfs_issued": "2026-12-19T00:00:00Z",
+      "smap": "2026-12-16T22:30:00Z",
+      "mode": "live",
+      "layers": 105,
+      "critical_km2_any": 287.81536464518194,
+      "alert_km2_any": 1448.8899731696579
+    },
+    {
+      "run": "2026-12-19T05:25:54Z",
+      "id": "20261219T052554Z",
+      "manifest": "now/history/20261219T052554Z/manifest.json",
+      "imerg": "2026-12-18T00Z",
+      "gfs_issued": "2026-12-19T00:00:00Z",
+      "smap": "2026-12-16T22:30:00Z",
+      "mode": "live",
+      "layers": 105,
+      "critical_km2_any": 198.0126831670816,
+      "alert_km2_any": 852.52544514382
+    },
+    {
+      "run": "2026-12-19T02:43:42Z",
+      "id": "20261219T024342Z",
+      "manifest": "now/history/20261219T024342Z/manifest.json",
+      "imerg": "2026-12-18T00Z",
+      "gfs_issued": "2026-12-18T18:00:00Z",
+      "smap": "2026-12-16T22:30:00Z",
+      "mode": "live",
+      "layers": 105,
+      "critical_km2_any": 114.37728509248879,
+      "alert_km2_any": 563.2782149593036
+    },
+    {
+      "run": "2026-12-18T22:09:53Z",
+      "id": "20261218T220953Z",
+      "manifest": "now/history/20261218T220953Z/manifest.json",
+      "imerg": "2026-12-18T00Z",
+      "gfs_issued": "2026-12-18T00:00:00Z",
+      "smap": "2026-12-16T22:30:00Z",
+      "mode": "live",
+      "layers": 105,
+      "critical_km2_any": 0.0,
+      "alert_km2_any": 0.0
+    },
+    {
+      "run": "2026-12-18T17:48:50Z",
+      "id": "20261218T174850Z",
+      "manifest": "now/history/20261218T174850Z/manifest.json",
+      "imerg": "2026-12-18T00Z",
+      "gfs_issued": "2026-12-18T00:00:00Z",
+      "smap": "2026-12-15T22:30:00Z",
+      "mode": "live",
+      "layers": 105,
+      "critical_km2_any": 0.0,
+      "alert_km2_any": 0.0
+    },
+    {
+      "run": "2026-12-18T14:29:14Z",
+      "id": "20261218T142914Z",
+      "manifest": "now/history/20261218T142914Z/manifest.json",
+      "imerg": "2026-12-18T00Z",
+      "gfs_issued": "2026-12-18T00:00:00Z",
+      "smap": "2026-12-15T22:30:00Z",
+      "mode": "live",
+      "layers": 105,
+      "critical_km2_any": 0.0,
+      "alert_km2_any": 0.0
+    }
+  ],
+  "archive": [
+    {
+      "run": "2026-12-18T09:48:26Z",
+      "id": "20261218T094826Z",
+      "manifest": "now/history/20261218T094826Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261218T094826Z/cog/tpi_flood_d0.tif",
+        "now/history/20261218T094826Z/cog/tpi_flood_d1.tif",
+        "now/history/20261218T094826Z/cog/tpi_flood_d2.tif",
+        "now/history/20261218T094826Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-18T00:02:04Z",
+      "id": "20261218T000204Z",
+      "manifest": "now/history/20261218T000204Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261218T000204Z/cog/tpi_flood_d0.tif",
+        "now/history/20261218T000204Z/cog/tpi_flood_d1.tif",
+        "now/history/20261218T000204Z/cog/tpi_flood_d2.tif",
+        "now/history/20261218T000204Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-17T13:21:43Z",
+      "id": "20261217T132143Z",
+      "manifest": "now/history/20261217T132143Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261217T132143Z/cog/tpi_flood_d0.tif",
+        "now/history/20261217T132143Z/cog/tpi_flood_d1.tif",
+        "now/history/20261217T132143Z/cog/tpi_flood_d2.tif",
+        "now/history/20261217T132143Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-17T10:37:57Z",
+      "id": "20261217T103757Z",
+      "manifest": "now/history/20261217T103757Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261217T103757Z/cog/tpi_flood_d0.tif",
+        "now/history/20261217T103757Z/cog/tpi_flood_d1.tif",
+        "now/history/20261217T103757Z/cog/tpi_flood_d2.tif",
+        "now/history/20261217T103757Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-17T06:08:25Z",
+      "id": "20261217T060825Z",
+      "manifest": "now/history/20261217T060825Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261217T060825Z/cog/tpi_flood_d0.tif",
+        "now/history/20261217T060825Z/cog/tpi_flood_d1.tif",
+        "now/history/20261217T060825Z/cog/tpi_flood_d2.tif",
+        "now/history/20261217T060825Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-17T00:16:35Z",
+      "id": "20261217T001635Z",
+      "manifest": "now/history/20261217T001635Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261217T001635Z/cog/tpi_flood_d0.tif",
+        "now/history/20261217T001635Z/cog/tpi_flood_d1.tif",
+        "now/history/20261217T001635Z/cog/tpi_flood_d2.tif",
+        "now/history/20261217T001635Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-16T18:29:01Z",
+      "id": "20261216T182901Z",
+      "manifest": "now/history/20261216T182901Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261216T182901Z/cog/tpi_flood_d0.tif",
+        "now/history/20261216T182901Z/cog/tpi_flood_d1.tif",
+        "now/history/20261216T182901Z/cog/tpi_flood_d2.tif",
+        "now/history/20261216T182901Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-16T12:28:02Z",
+      "id": "20261216T122802Z",
+      "manifest": "now/history/20261216T122802Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261216T122802Z/cog/tpi_flood_d0.tif",
+        "now/history/20261216T122802Z/cog/tpi_flood_d1.tif",
+        "now/history/20261216T122802Z/cog/tpi_flood_d2.tif",
+        "now/history/20261216T122802Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-16T06:01:13Z",
+      "id": "20261216T060113Z",
+      "manifest": "now/history/20261216T060113Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261216T060113Z/cog/tpi_flood_d0.tif",
+        "now/history/20261216T060113Z/cog/tpi_flood_d1.tif",
+        "now/history/20261216T060113Z/cog/tpi_flood_d2.tif",
+        "now/history/20261216T060113Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-16T01:41:27Z",
+      "id": "20261216T014127Z",
+      "manifest": "now/history/20261216T014127Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261216T014127Z/cog/tpi_flood_d0.tif",
+        "now/history/20261216T014127Z/cog/tpi_flood_d1.tif",
+        "now/history/20261216T014127Z/cog/tpi_flood_d2.tif",
+        "now/history/20261216T014127Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-15T21:28:07Z",
+      "id": "20261215T212807Z",
+      "manifest": "now/history/20261215T212807Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261215T212807Z/cog/tpi_flood_d0.tif",
+        "now/history/20261215T212807Z/cog/tpi_flood_d1.tif",
+        "now/history/20261215T212807Z/cog/tpi_flood_d2.tif",
+        "now/history/20261215T212807Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-15T12:07:51Z",
+      "id": "20261215T120751Z",
+      "manifest": "now/history/20261215T120751Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261215T120751Z/cog/tpi_flood_d0.tif",
+        "now/history/20261215T120751Z/cog/tpi_flood_d1.tif",
+        "now/history/20261215T120751Z/cog/tpi_flood_d2.tif",
+        "now/history/20261215T120751Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-15T06:27:28Z",
+      "id": "20261215T062728Z",
+      "manifest": "now/history/20261215T062728Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261215T062728Z/cog/tpi_flood_d0.tif",
+        "now/history/20261215T062728Z/cog/tpi_flood_d1.tif",
+        "now/history/20261215T062728Z/cog/tpi_flood_d2.tif",
+        "now/history/20261215T062728Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-15T00:27:13Z",
+      "id": "20261215T002713Z",
+      "manifest": "now/history/20261215T002713Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261215T002713Z/cog/tpi_flood_d0.tif",
+        "now/history/20261215T002713Z/cog/tpi_flood_d1.tif",
+        "now/history/20261215T002713Z/cog/tpi_flood_d2.tif",
+        "now/history/20261215T002713Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-14T18:27:43Z",
+      "id": "20261214T182743Z",
+      "manifest": "now/history/20261214T182743Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261214T182743Z/cog/tpi_flood_d0.tif",
+        "now/history/20261214T182743Z/cog/tpi_flood_d1.tif",
+        "now/history/20261214T182743Z/cog/tpi_flood_d2.tif",
+        "now/history/20261214T182743Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-14T12:26:14Z",
+      "id": "20261214T122614Z",
+      "manifest": "now/history/20261214T122614Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261214T122614Z/cog/tpi_flood_d0.tif",
+        "now/history/20261214T122614Z/cog/tpi_flood_d1.tif",
+        "now/history/20261214T122614Z/cog/tpi_flood_d2.tif",
+        "now/history/20261214T122614Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-14T08:24:06Z",
+      "id": "20261214T082406Z",
+      "manifest": "now/history/20261214T082406Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261214T082406Z/cog/tpi_flood_d0.tif",
+        "now/history/20261214T082406Z/cog/tpi_flood_d1.tif",
+        "now/history/20261214T082406Z/cog/tpi_flood_d2.tif",
+        "now/history/20261214T082406Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-14T03:27:36Z",
+      "id": "20261214T032736Z",
+      "manifest": "now/history/20261214T032736Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261214T032736Z/cog/tpi_flood_d0.tif",
+        "now/history/20261214T032736Z/cog/tpi_flood_d1.tif",
+        "now/history/20261214T032736Z/cog/tpi_flood_d2.tif",
+        "now/history/20261214T032736Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-13T21:53:17Z",
+      "id": "20261213T215317Z",
+      "manifest": "now/history/20261213T215317Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261213T215317Z/cog/tpi_flood_d0.tif",
+        "now/history/20261213T215317Z/cog/tpi_flood_d1.tif",
+        "now/history/20261213T215317Z/cog/tpi_flood_d2.tif",
+        "now/history/20261213T215317Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-13T20:26:55Z",
+      "id": "20261213T202655Z",
+      "manifest": "now/history/20261213T202655Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261213T202655Z/cog/tpi_flood_d0.tif",
+        "now/history/20261213T202655Z/cog/tpi_flood_d1.tif",
+        "now/history/20261213T202655Z/cog/tpi_flood_d2.tif",
+        "now/history/20261213T202655Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-13T15:27:57Z",
+      "id": "20261213T152757Z",
+      "manifest": "now/history/20261213T152757Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261213T152757Z/cog/tpi_flood_d0.tif",
+        "now/history/20261213T152757Z/cog/tpi_flood_d1.tif",
+        "now/history/20261213T152757Z/cog/tpi_flood_d2.tif",
+        "now/history/20261213T152757Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-13T06:03:00Z",
+      "id": "20261213T060300Z",
+      "manifest": "now/history/20261213T060300Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261213T060300Z/cog/tpi_flood_d0.tif",
+        "now/history/20261213T060300Z/cog/tpi_flood_d1.tif",
+        "now/history/20261213T060300Z/cog/tpi_flood_d2.tif",
+        "now/history/20261213T060300Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-13T04:57:54Z",
+      "id": "20261213T045754Z",
+      "manifest": "now/history/20261213T045754Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261213T045754Z/cog/tpi_flood_d0.tif",
+        "now/history/20261213T045754Z/cog/tpi_flood_d1.tif",
+        "now/history/20261213T045754Z/cog/tpi_flood_d2.tif",
+        "now/history/20261213T045754Z/cog/tpi_flood_d3.tif"
+      ]
+    },
+    {
+      "run": "2026-12-12T11:36:41Z",
+      "id": "20261212T113641Z",
+      "manifest": "now/history/20261212T113641Z/manifest.json",
+      "flood_cogs": [
+        "now/history/20261212T113641Z/cog/tpi_flood_d0.tif",
+        "now/history/20261212T113641Z/cog/tpi_flood_d1.tif",
+        "now/history/20261212T113641Z/cog/tpi_flood_d2.tif",
+        "now/history/20261212T113641Z/cog/tpi_flood_d3.tif"
+      ]
+    }
+  ],
+  "archive_note": "runs 9..32 (~4 d): TPI_flood d0..d3 COGs only (uint8, TPI = value/250, 255 = no data) for NISAR agreement leads; not playable"
+}

@@ -1,0 +1,191 @@
+{
+  "generated_at": "2026-12-19T13:42:38.106954Z",
+  "critical_km2": {
+    "slide": 8.787476704652207,
+    "flood": 279.0278879405297,
+    "any": 287.81536464518194,
+    "any_today_or_d1": 2841.4559294134615
+  },
+  "critical_km2_def": "today, class Crítico only (TPI > 0.6, A8); any = slide OR flood; any_today_or_d1 adds D+1; Brazilian land only",
+  "alert_km2": {
+    "slide": 385.0759100359461,
+    "flood": 1063.814063133712,
+    "any": 1448.8899731696579,
+    "any_today_or_d1": 9991.302079949299
+  },
+  "alert_km2_def": "today, class Alto or Crítico (TPI > 0.4) = 'High or above'; any = slide OR flood; any_today_or_d1 adds D+1; Brazilian land only",
+  "stats_domain": "Brazilian land in the bbox (IBGE outline, MCD12Q1 water excluded)",
+  "water_mask": "JRC GSW occurrence >= 50 % OR MCD12Q1 IGBP 17",
+  "water_masked_km2": 230375.42570306256,
+  "stats_domain_km2": 639237.8169529925,
+  "nodata_km2": {
+    "slide": 2463.036442201212,
+    "flood": 2463.036442201212
+  },
+  "filled_km2": 0.0,
+  "soil_fill_note": "L31: S at pixels whose nearest SMAP L4 cell is a gap is taken from the nearest valid SMAP cell within 9 km (one SMAP cell); farther stays nodata",
+  "people_exposed": 913853,
+  "people_alert": 912147,
+  "people_critical": 689954,
+  "_unpublished_people_estimates": {
+    "people_alert": null,
+    "people_critical": null,
+    "note": "0.01 deg GEE pop, ~30 % low; diagnostic only"
+  },
+  "forecast_source": "noaa-gfs",
+  "imerg_source": "gesdisc-early",
+  "classes_km2": {
+    "landslide": {
+      "Baixo": 635153.9413314038,
+      "Moderado": 1235.7632693515254,
+      "Alto": 376.2884333312939,
+      "Crítico": 8.787476704652207
+    },
+    "flood": {
+      "Baixo": 634823.1362593524,
+      "Moderado": 887.8301883051365,
+      "Alto": 784.7861751931821,
+      "Crítico": 279.0278879405297
+    }
+  },
+  "data_dates": {
+    "imerg": "2026-12-19T00Z",
+    "smap": "2026-12-16T22:30:00Z",
+    "smap_granule": "SMAP_L4_SM_gph_20261216T223000_Vv8013_001.h5",
+    "smap_age_days": 3,
+    "smap_label": "SMAP de 16/12, 3 dias",
+    "gfs_issued": "2026-12-19T00:00:00Z",
+    "clim_doy_used": {
+      "354": 354,
+      "355": 355,
+      "356": 356,
+      "357": 357
+    },
+    "clim_source": "imerg-final-0p1",
+    "nisar_pre": "2026-12-04",
+    "nisar_post": "2026-12-16",
+    "opera-dswx-s1": "2026-12-18T22:16:09Z",
+    "nisar-gcov": "2026-12-16T21:50:30Z",
+    "tpi_critical": "2026-12-20",
+    "response": "2026-12-19T13:50:27Z"
+  },
+  "response": {
+    "schema": "tipping-point/response@1",
+    "generated_at": "2026-12-19T13:50:27Z",
+    "bbox": [
+      -58.0,
+      -34.0,
+      -48.0,
+      -22.5
+    ],
+    "people_flooded": 1815,
+    "people_flooded_lower": 285,
+    "people_critical": 689954,
+    "people_alert": 912147,
+    "people_exposed": 913853,
+    "flooded_km2": 854.231,
+    "flooded_km2_lower": 96.669,
+    "critical_km2": 30437.364,
+    "alert_km2": 36700.282,
+    "critical_km2_def": "Crítico only (TPI > 0.6, A8); alert_km2 = Alto or Crítico (TPI > 0.4)",
+    "exposed_km2": 37416.946,
+    "overlap_km2": 116.66,
+    "sources": {
+      "opera-dswx-s1": {
+        "geojson": "response/flood_dswx.geojson",
+        "meta": "response/dswx_meta.json",
+        "features": 407,
+        "features_lower": 95,
+        "flooded_km2": 368.394,
+        "flooded_km2_lower": 48.197,
+        "people_flooded": 604,
+        "people_flooded_lower": 182,
+        "meta_flooded_km2": 368.932,
+        "latest_acquired": "2026-12-18T22:16:09Z",
+        "latency_h": 11.08,
+        "n_granules": 1447,
+        "new_km2": 356.759,
+        "receded_km2": 442.837,
+        "status": "ok"
+      },
+      "nisar-gcov": {
+        "geojson": "response/flood_nisar.geojson",
+        "meta": "response/nisar_meta.json",
+        "features": 1293,
+        "features_lower": 473,
+        "flooded_km2": 602.496,
+        "flooded_km2_lower": 50.625,
+        "people_flooded": 1273,
+        "people_flooded_lower": 106,
+        "meta_flooded_km2": 653.68,
+        "latest_acquired": "2026-12-16T21:50:30Z",
+        "latency_h": 44.21,
+        "n_granules": 417,
+        "new_km2": 653.68,
+        "receded_km2": 113.04,
+        "status": "ok"
+      },
+      "tpi-critical": {
+        "geojson": "geojson/critical_areas.geojson",
+        "features": 248,
+        "days": [
+          "2026-12-19",
+          "2026-12-20"
+        ],
+        "classes": {
+          "Alto": 143,
+          "Crítico": 105
+        },
+        "critical_km2": 30437.364,
+        "alert_km2": 36700.282,
+        "people_critical": 689954,
+        "people_alert": 912147,
+        "status": "ok"
+      }
+    },
+    "nisar": {
+      "pre_granule": "NISAR_L2_PR_GCOV_037_082_D_103_2005_DHDH_A_20261204T215030_20261204T215104_P05036_N_F_J_001",
+      "post_granule": "NISAR_L2_PR_GCOV_038_082_D_103_2005_DHDH_A_20261216T215030_20261216T215105_P05036_N_F_J_001",
+      "pre_acquired": "2026-12-04T21:50:30Z",
+      "post_acquired": "2026-12-16T21:50:30Z",
+      "track": 82,
+      "look": "D",
+      "frame": 103
+    },
+    "priority_zones": {
+      "geojson": "geojson/priority_zones.geojson",
+      "municipalities": 171
+    },
+    "people_source": "GPW v4.11 2020 population count (unadjusted), 30 arc-sec (data/now/static/gpw/gpw_popcount_2020_30sec.tif)",
+    "people_method": "GPW v4.11 2020 population count (unadjusted) on its native 30 arc-sec grid, each cell weighted by the fraction of its area covered by the mapped polygons (exact polygon-cell intersection); unions deduplicate overlaps",
+    "method": {
+      "area": "geodesic polygon area (shapely union, pyproj.Geod WGS84)",
+      "people": "GPW v4.11 2020 population count (unadjusted) on its native 30 arc-sec grid, each cell weighted by the fraction of its area covered by the mapped polygons (exact polygon-cell intersection); unions deduplicate overlaps",
+      "confidence": "headline = standard confidence (absent = standard); *_lower = lower-confidence not covered by standard"
+    },
+    "res_deg": 0.0025,
+    "_null_reasons": {}
+  },
+  "nisar_water": {
+    "pass_date": "2026-12-16",
+    "pass_track": "074A",
+    "age_days": 3,
+    "water_km2": 2798.958,
+    "outside_floodplain_pct": 79.2,
+    "raised_km2": 580.845,
+    "rule": "risk raised to Critical only for NISAR water on the HAND ≤ 5 m floodplain",
+    "tpi_today": {
+      "high_plus": {
+        "hit_pct": 0.2,
+        "area_share_pct": 3.41,
+        "lift": 0.07
+      },
+      "critical": {
+        "hit_pct": 0.0,
+        "area_share_pct": 2.84,
+        "lift": 0.01
+      }
+    },
+    "definition": "NISAR water = HH < −18 dB on Brazilian land outside permanent water, latest pass ≤ 12 d before today; hit = share of that water the TPI flags (today's map)"
+  }
+}
