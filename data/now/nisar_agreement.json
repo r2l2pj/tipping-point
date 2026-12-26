@@ -1,0 +1,108 @@
+{
+ "map_day": "20261226",
+ "passes": [
+  "nisar_hh_20261214_053D",
+  "nisar_hh_20261215_060A",
+  "nisar_hh_20261216_074A",
+  "nisar_hh_20261216_082D",
+  "nisar_hh_20261218_103A",
+  "nisar_hh_20261218_111D",
+  "nisar_hh_20261219_125D",
+  "nisar_hh_20261220_132A",
+  "nisar_hh_20261221_154D",
+  "nisar_hh_20261222_161A",
+  "nisar_hh_20261223_002A",
+  "nisar_hh_20261223_010D"
+ ],
+ "pass_dates": [
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-16",
+  "2026-12-18",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20",
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-23"
+ ],
+ "pass_tracks": [],
+ "water_cells": 3015,
+ "water_km2": 3287.78,
+ "observed_cells": 408367,
+ "outside_floodplain_pct": 70.6,
+ "observed": {
+  "n_ref": 3015,
+  "alto_plus": {
+   "hit_pct": 7.03,
+   "area_pct": 4.214,
+   "lift": 1.67
+  },
+  "critico": {
+   "hit_pct": 1.72,
+   "area_pct": 1.814,
+   "lift": 0.95
+  }
+ },
+ "forecast": {
+  "lead_1d": {
+   "n_ref": 3015,
+   "alto_plus": {
+    "hit_pct": 1.36,
+    "area_pct": 0.818,
+    "lift": 1.66
+   },
+   "critico": {
+    "hit_pct": 0.2,
+    "area_pct": 0.319,
+    "lift": 0.62
+   },
+   "frames": [
+    "history/20261222T192643Z/cog/tpi_flood_d1.tif -> 2026-12-23"
+   ]
+  },
+  "lead_2d": {
+   "n_ref": 3015,
+   "alto_plus": {
+    "hit_pct": 5.87,
+    "area_pct": 3.02,
+    "lift": 1.94
+   },
+   "critico": {
+    "hit_pct": 1.86,
+    "area_pct": 0.887,
+    "lift": 2.09
+   },
+   "frames": [
+    "history/20261221T232117Z/cog/tpi_flood_d2.tif -> 2026-12-23"
+   ]
+  },
+  "lead_3d": {
+   "n_ref": 3015,
+   "alto_plus": {
+    "hit_pct": 3.28,
+    "area_pct": 2.443,
+    "lift": 1.34
+   },
+   "critico": {
+    "hit_pct": 0.43,
+    "area_pct": 0.867,
+    "lift": 0.5
+   },
+   "frames": [
+    "history/20261220T192439Z/cog/tpi_flood_d3.tif -> 2026-12-23"
+   ]
+  }
+ },
+ "status": "scored",
+ "pass_age_days": 3,
+ "pass_track": "002A",
+ "limits": [
+  "today's TPI vs a NISAR pass up to 12 d old (pass_age_days)",
+  "forecast leads need archived runs issued 1-3 d before the pass (history keeps a rolling window)",
+  "no M1 terrain ratio for Now (no T_flood grid in the Now outputs)"
+ ],
+ "reference": "NISAR water: HH < -18 dB, not permanent water, latest pass <= 12 d (candidates)"
+}

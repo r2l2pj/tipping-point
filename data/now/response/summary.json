@@ -1,0 +1,93 @@
+{
+  "schema": "tipping-point/response@1",
+  "generated_at": "2026-12-26T07:58:22Z",
+  "bbox": [
+    -58.0,
+    -34.0,
+    -48.0,
+    -22.5
+  ],
+  "people_flooded": 172,
+  "people_flooded_lower": 87,
+  "people_critical": 106327,
+  "people_alert": 587981,
+  "people_exposed": 588135,
+  "flooded_km2": 115.547,
+  "flooded_km2_lower": 19.483,
+  "critical_km2": 24720.964,
+  "alert_km2": 39033.983,
+  "critical_km2_def": "Cr\u00edtico only (TPI > 0.6, A8); alert_km2 = Alto or Cr\u00edtico (TPI > 0.4)",
+  "exposed_km2": 39138.862,
+  "overlap_km2": null,
+  "sources": {
+    "opera-dswx-s1": {
+      "geojson": "response/flood_dswx.geojson",
+      "meta": "response/dswx_meta.json",
+      "features": 165,
+      "features_lower": 39,
+      "flooded_km2": 115.547,
+      "flooded_km2_lower": 19.483,
+      "people_flooded": 172,
+      "people_flooded_lower": 87,
+      "meta_flooded_km2": 115.765,
+      "latest_acquired": "2026-12-25T22:07:41Z",
+      "latency_h": 5.52,
+      "n_granules": 19,
+      "new_km2": 87.01,
+      "receded_km2": 13.032,
+      "status": "ok"
+    },
+    "nisar-gcov": {
+      "geojson": null,
+      "meta": "response/nisar_meta.json",
+      "features": null,
+      "features_lower": null,
+      "flooded_km2": null,
+      "flooded_km2_lower": null,
+      "people_flooded": null,
+      "people_flooded_lower": null,
+      "meta_flooded_km2": null,
+      "latest_acquired": null,
+      "latency_h": null,
+      "n_granules": 426,
+      "new_km2": null,
+      "receded_km2": null,
+      "status": "missing"
+    },
+    "tpi-critical": {
+      "geojson": "geojson/critical_areas.geojson",
+      "features": 901,
+      "days": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "classes": {
+        "Alto": 471,
+        "Cr\u00edtico": 430
+      },
+      "critical_km2": 24720.964,
+      "alert_km2": 39033.983,
+      "people_critical": 106327,
+      "people_alert": 587981,
+      "status": "ok"
+    }
+  },
+  "nisar": null,
+  "priority_zones": {
+    "geojson": "geojson/priority_zones.geojson",
+    "municipalities": 129
+  },
+  "people_source": "GPW v4.11 2020 population count (unadjusted), 30 arc-sec (data/now/static/gpw/gpw_popcount_2020_30sec.tif)",
+  "people_method": "GPW v4.11 2020 population count (unadjusted) on its native 30 arc-sec grid, each cell weighted by the fraction of its area covered by the mapped polygons (exact polygon-cell intersection); unions deduplicate overlaps",
+  "method": {
+    "area": "geodesic polygon area (shapely union, pyproj.Geod WGS84)",
+    "people": "GPW v4.11 2020 population count (unadjusted) on its native 30 arc-sec grid, each cell weighted by the fraction of its area covered by the mapped polygons (exact polygon-cell intersection); unions deduplicate overlaps",
+    "confidence": "headline = standard confidence (absent = standard); *_lower = lower-confidence not covered by standard"
+  },
+  "res_deg": 0.0025,
+  "_null_reasons": {
+    "flood_nisar": "response/flood_nisar.geojson missing \u2014 nisar-gcov candidates absent",
+    "nisar-gcov.latest_acquired": "latest_acquired absent in nisar_meta.json",
+    "nisar-gcov.latency_h": "latency_h absent in nisar_meta.json"
+  }
+}
