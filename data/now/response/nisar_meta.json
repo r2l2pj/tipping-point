@@ -1,0 +1,78 @@
+{
+  "source": "nisar-gcov",
+  "collection": "NISAR_L2_GCOV_V1",
+  "generated_at": "2027-01-02T16:23:52Z",
+  "bbox": [
+    -58.0,
+    -34.0,
+    -48.0,
+    -22.5
+  ],
+  "latest_acquired": null,
+  "latency_h": null,
+  "n_granules": 428,
+  "pairs": [],
+  "rejected_pairs": [
+    {
+      "pre": "NISAR_L2_PR_GCOV_038_125_D_100_4005_DHDH_A_20261219T212403_20261219T212426_P05036_N_P_J_001",
+      "post": "NISAR_L2_PR_GCOV_039_125_D_100_4005_DHDH_A_20261231T212352_20261231T212426_P05036_N_F_J_001",
+      "reason": "water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used"
+    },
+    {
+      "pre": "NISAR_L2_PR_GCOV_038_125_D_101_4005_DHDH_A_20261219T212425_20261219T212459_P05036_N_F_J_001",
+      "post": "NISAR_L2_PR_GCOV_039_125_D_101_4005_DHDH_A_20261231T212425_20261231T212500_P05036_N_F_J_001",
+      "reason": "water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used"
+    },
+    {
+      "pre": "NISAR_L2_PR_GCOV_038_125_D_102_4005_DHDH_A_20261219T212458_20261219T212533_P05036_N_F_J_001",
+      "post": "NISAR_L2_PR_GCOV_039_125_D_102_4005_DHDH_A_20261231T212459_20261231T212534_P05036_N_F_J_001",
+      "reason": "water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used"
+    },
+    {
+      "pre": "NISAR_L2_PR_GCOV_038_125_D_103_2005_DHDH_M_20261219T212532_20261219T212607_P05036_N_F_J_001",
+      "post": "NISAR_L2_PR_GCOV_039_125_D_103_2005_DHDH_M_20261231T212533_20261231T212607_P05036_N_F_J_001",
+      "reason": "water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used"
+    },
+    {
+      "pre": "NISAR_L2_PR_GCOV_038_125_D_104_2005_DHDH_A_20261219T212606_20261219T212643_P05036_N_F_J_001",
+      "post": "NISAR_L2_PR_GCOV_039_125_D_104_2005_DHDH_A_20261231T212606_20261231T212644_P05036_N_F_J_001",
+      "reason": "water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used"
+    }
+  ],
+  "flooded_km2": null,
+  "open_water_km2": null,
+  "bright_km2": null,
+  "new_km2": null,
+  "receded_km2": null,
+  "people_flooded": null,
+  "method": {
+    "algorithm": "tp.flood_mask.flood_mask (wa_2025): pre->post dB drop < -3.0 dB into water (Otsu, clamp -15.0 dB), pre-water excluded, HAND gate, bright-flood layer, MMU 3.0 ha",
+    "res_m": 100.0,
+    "multilook": "mean linear power per block",
+    "hand": "HAND (m), data/static/south_brazil/terrain/hand_90m.tif",
+    "people": "GPW v4.11 2020 count, pixel-centre sampled, area-weighted"
+  },
+  "_null_reasons": {
+    "pair 125D_100": "water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used",
+    "pair 125D_101": "water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used",
+    "pair 125D_102": "water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used",
+    "pair 125D_103": "water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used",
+    "pair 125D_104": "water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used",
+    "pairs": "no comparable NISAR pair this pass (water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used)",
+    "flooded_km2": "no comparable NISAR pair this pass (water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used)",
+    "new_km2": "no comparable NISAR pair this pass (water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used)",
+    "receded_km2": "no comparable NISAR pair this pass (water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used)",
+    "people_flooded": "no comparable NISAR pair this pass (water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used)",
+    "open_water_km2": "no comparable NISAR pair this pass (water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used)",
+    "bright_km2": "no comparable NISAR pair this pass (water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used)"
+  },
+  "search_window": [
+    "2026-11-03T16:23:52Z",
+    "2027-01-02T16:23:52Z"
+  ],
+  "newest_available_acquired": "2026-12-31T21:26:06Z",
+  "newer_unpaired": [],
+  "status": "no_usable_pair",
+  "status_label": "No usable NISAR pair this pass \u2014 flood candidates not computed (water threshold fell back to -15.0 dB (fallback, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used; water threshold fell back to -15.0 dB (adaptive, at the clamp): per-scene calibration failed, pair not used)",
+  "geojson": null
+}
